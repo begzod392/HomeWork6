@@ -1,0 +1,25 @@
+.box {
+    text-align: center;
+    background-color: green;
+    color: white;
+}
+
+
+
+
+
+<style>
+table {
+  border-collapse: collapse;
+  width: 300%;
+  height: 300px;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #DDD;
+}
+
+tr:hover {background-color: #D6EEEE;}
+</style>
